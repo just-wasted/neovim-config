@@ -56,6 +56,18 @@ vim.lsp.config('pylsp', {
   },
 })
 
+vim.lsp.config('basedpyright', {
+  settings = {
+    basedpyright = {
+      plugins = {
+        pycodestyle = {
+          enabled = false, -- Deaktiviert pycodestyle komplett
+        },
+      },
+    },
+  },
+})
+
 vim.lsp.enable({
   'bashls',
   'clangd',
