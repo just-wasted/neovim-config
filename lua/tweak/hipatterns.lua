@@ -8,6 +8,7 @@ local hi_todo = function(words, hl_name)
   local patterns = vim
     .iter(words)
     :map(function(word)
+---@diagnostic disable-next-line: missing-return-value
       return { '%f[%w]' .. word .. '%f[%W]', word .. '[: ]' }
     end)
     :flatten()
@@ -22,7 +23,7 @@ local hi_todo = function(words, hl_name)
 
       local row = data.line - 1
       local col = data.from_col - 1
-      local captures = vim.treesitter.get_captures_at_pos(buf, row, col)
+      local captures = vim.treesitter.get_captures(buf, row, col)
       for _, capture in ipairs(captures or {}) do
         if capture.capture:match("comment") then
           return hl_name

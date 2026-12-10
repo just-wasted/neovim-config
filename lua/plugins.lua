@@ -83,6 +83,7 @@ require('which-key').setup({
     { '<leader>h', group = 'Git Hunks' },
     { '<leader>m', group = 'Map' },
     { '<leader>q', group = 'Quickfix' },
+    { '<leader>s', group = 'Search' },
   },
 })
 require('treesitter')
