@@ -32,6 +32,7 @@ vim.opt.expandtab = true
 
 vim.opt.smoothscroll = true
 vim.opt.scrolloff = 5
+vim.opt.scrolloffpad = 1
 vim.opt.virtualedit = 'block'
 
 vim.opt.ignorecase = true
